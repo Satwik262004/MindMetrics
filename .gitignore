@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Backups and duplicate frontend
+frontend - Backup/
+mindmetrics-frontend/
+mindmetrics-frontend.zip
+
+# Environment variables
+.env
+**/.env
